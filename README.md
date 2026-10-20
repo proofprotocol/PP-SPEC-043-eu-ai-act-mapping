@@ -1,7 +1,7 @@
 # PP-SPEC-043: Proof Protocol Mapping to the EU AI Act
 
 **Status:** DRAFT v0.1  
-**Author:** Craig Ellrod / Nebulonium, Inc. / HACKERverse®  
+**Author:** Craig Thomas Ellrod  
 **License:** Proof Protocol License 1.0; text Apache License 2.0 under Part A. See LICENSE.md.
 
 **Normative specification:** [`PP-SPEC-043-EU-AI-Act-Mapping.md`](./PP-SPEC-043-EU-AI-Act-Mapping.md)

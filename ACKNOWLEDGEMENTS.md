@@ -1,7 +1,7 @@
 # Acknowledgements
 
 Work: PP-SPEC-043: Proof Protocol Mapping to the EU AI Act
-Licensor: Nebulonium, Inc., dba HACKERverse (Proof Protocol)
+Licensor: Craig Thomas Ellrod (Proof Protocol)
 
 [ACKNOWLEDGED]
 None
